@@ -332,5 +332,4 @@ Copyright (c) 2026 Emir Erdemir.
 
 ## Related repositories
 
-- [signal-lab](https://github.com/emirerdemir1/signal-lab)
-- [rlc-response](https://github.com/emirerdemir1/rlc-response)
+- [smps-design](https://github.com/emirerdemir1/smps-design)
