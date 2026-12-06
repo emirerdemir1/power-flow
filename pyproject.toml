@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-flow"
+version = "0.1.0"
+description = "Dependency-free electric power-flow analysis: Y-bus, Newton-Raphson and Gauss-Seidel."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Emir Erdemir" }]
+keywords = [
+    "power-flow",
+    "load-flow",
+    "power-systems",
+    "newton-raphson",
+    "gauss-seidel",
+    "ybus",
+    "per-unit",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.scripts]
+power-flow = "power_flow.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/emirerdemir1/power-flow"
+
+[tool.setuptools]
+packages = ["power_flow"]
